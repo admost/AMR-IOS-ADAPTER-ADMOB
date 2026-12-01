@@ -3,6 +3,10 @@
 Changelog for AMRAdapterAdmob. 
 GoogleMobileAds [changelog](https://developers.google.com/admob/ios/rel-notes)
 
+## [13.13.0] - 2026-12-01
+### Updated
+- Official release for Google-Mobile-Ads-SDK 13.13.0
+
 ## [13.12.0] - 2026-11-09
 ### Updated
 - Official release for Google-Mobile-Ads-SDK 13.12.0
